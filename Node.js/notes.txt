@@ -1,0 +1,3 @@
+pushed to CallStack -> pop()
+Mircotask queue (Promise)
+MarcoTask queue (setTimeout, setInterval, setImmediate, I/O, UI rendering)

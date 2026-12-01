@@ -38,9 +38,7 @@ function Registration() {
         ),
       );
       setEditingUserId(null);
-    } else {
-      setUsers((current) => [...current, { id: crypto.randomUUID(), ...formData }]);
-    }
+    }+
 
     setFormData(emptyForm);
   }
@@ -74,10 +72,10 @@ function Registration() {
             <input
               autoComplete="name"
               name="username"
+              value={formData.username}
               onChange={handleChange}
               placeholder="Enter username"
               required
-              value={formData.username}
             />
             {errors.username?.[0] && <span role="alert">{errors.username[0]}</span>}
           </label>
