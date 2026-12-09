@@ -1,0 +1,28 @@
+mohamedzharif18_db_user
+
+OKr4TXVxFSLdOdEw
+
+mongodb+srv://mohamedzharif18_db_user:OKr4TXVxFSLdOdEw@auth.evedurn.mongodb.net/
+
+
+
+
+
+
+
+
+
+
+
+
+
+Server   -->    Route    -->    Middleware  -->     Controller   -->   Model    --> Response
+                  |                   |                  |               |
+                  |                   |                  |               | 
+                  |                   |                  |               |
+                  V                   V                  \_              |
+                                                          |              |
+                 Export in route     Export in Middleware |_____         |______________
+                                                               |                        |
+                                                               V                        V
+                 import to Server    import to route            import to Route        import to Controller

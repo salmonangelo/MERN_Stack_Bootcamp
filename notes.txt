@@ -1,0 +1,3 @@
+--save-dev <dependencies>          --> used to download dependencies for development purpose 
+
+npm --save-dev jest

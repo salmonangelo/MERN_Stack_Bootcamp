@@ -1,0 +1,78 @@
+Testing -  To check weather the application works as expected or not 
+
+Testing Types
+ 1. Unit testing          - test individual functios                     | password validation 
+ 2. Integration testing   - test multiple components together            | API + database 
+ 3. functional testing    - checks application functionality  
+ 4. security testing      - idnetifies security weakness
+ 5. Performance testing   - checks application performance 
+
+
+ jest -  javascript testing framework 
+
+    npm i --save-dev jest   ---> command to create a development dependensies
+
+|```````````````````````|```````````````````````````````````````````````````````````````````|
+|   1. describe()       | Groups related test cases                                         |
+|```````````````````````|```````````````````````````````````````````````````````````````````|
+|   2. test() / it()    | defines an individual test                                        |
+|```````````````````````|```````````````````````````````````````````````````````````````````|
+|   3. expect()         | checks weatehr teh actual result matches the expected result      |
+`````````````````````````````````````````````````````````````````````````````````````````````
+
+Super Test   ---> Frame Work for API Testing Without using Postman or browser (it is a node.js library)
+
+npm audit --> used to find vulnerabilities
+
+npm audit fix  --> use to fix it  if it is not used then the best is to use external tools which is main in CI/CD Pipeline 
+
+server commands
+
+sudo apt update
+
+
+
+
+
+```powershell
+# Launch Ubuntu from Windows PowerShell
+wsl -d Ubuntu
+```
+
+```bash
+# Update package information
+sudo apt update
+
+# Upgrade installed packages
+sudo apt upgrade -y
+
+# Install Nginx
+sudo apt install nginx
+
+# Check Nginx version
+nginx -v
+
+# Start Nginx
+sudo service nginx start
+
+# Check Nginx status
+sudo service nginx status
+
+# Open Nginx website directory
+cd /var/www/html
+
+# List files
+ls
+
+# Create/edit HTML file
+sudo nano /var/www/html/index.html
+
+# Restart Nginx
+sudo service nginx restart
+
+# Stop Nginx
+sudo service nginx stop
+
+# Exit Ubuntu
+exit
+```
